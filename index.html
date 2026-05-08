@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservas de Hotel</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<div class="contenedor">
+<h1>Registro de Reservas de Hotel</h1>
+<label>Nombre del cliente:</label>
+<input type="text" id="nombreCliente" placeholder="Ingrese nombre del cliente">
+<label>Tipo de habitación:</label>
+<select id="tipoHabitacion">
+<option value="">Seleccione una opción</option>
+<option value="Individual">Individual</option>
+<option value="Doble">Doble</option>
+<option value="Suite">Suite</option>
+</select>
+<label>Cantidad de noches:</label>
+<input type="number" id="cantidadNoches" placeholder="Ingrese cantidad de noches">
+<div class="botones">
+<button id="btnGuardar">Guardar reserva</button>
+<button id="btnMostrar">Mostrar reservas</button>
+</div>
+<div id="mensaje"></div>
+<div id="listaReservas"></div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
